@@ -1,0 +1,1090 @@
+[
+  {
+    "trial_num": 0,
+    "timestamp": "2026-04-07T12:37:14.398143",
+    "params": {
+      "num_leaves": 50,
+      "learning_rate": 0.08927180304353628,
+      "min_data_in_leaf": 24,
+      "lambda_l1": 0.5986584841970366,
+      "lambda_l2": 0.15601864044243652,
+      "feature_fraction": 0.5779972601681014,
+      "bagging_fraction": 0.5290418060840998,
+      "bagging_freq": 9,
+      "max_depth": 13
+    },
+    "balanced_accuracy": 0.9646884016569143,
+    "status": "completed"
+  },
+  {
+    "trial_num": 1,
+    "timestamp": "2026-04-07T12:38:42.682764",
+    "params": {
+      "num_leaves": 77,
+      "learning_rate": 0.010485387725194618,
+      "min_data_in_leaf": 30,
+      "lambda_l1": 0.8324426408004217,
+      "lambda_l2": 0.21233911067827616,
+      "feature_fraction": 0.5909124836035503,
+      "bagging_fraction": 0.5917022549267169,
+      "bagging_freq": 4,
+      "max_depth": 12
+    },
+    "balanced_accuracy": 0.9608389261437088,
+    "status": "completed"
+  },
+  {
+    "trial_num": 2,
+    "timestamp": "2026-04-07T12:40:08.200639",
+    "params": {
+      "num_leaves": 54,
+      "learning_rate": 0.019553708662745254,
+      "min_data_in_leaf": 20,
+      "lambda_l1": 0.13949386065204183,
+      "lambda_l2": 0.29214464853521815,
+      "feature_fraction": 0.6831809216468459,
+      "bagging_fraction": 0.728034992108518,
+      "bagging_freq": 8,
+      "max_depth": 6
+    },
+    "balanced_accuracy": 0.9636666675358393,
+    "status": "completed"
+  },
+  {
+    "trial_num": 3,
+    "timestamp": "2026-04-07T12:41:25.284774",
+    "params": {
+      "num_leaves": 61,
+      "learning_rate": 0.03912141628549695,
+      "min_data_in_leaf": 6,
+      "lambda_l1": 0.6075448519014384,
+      "lambda_l2": 0.17052412368729153,
+      "feature_fraction": 0.5325257964926398,
+      "bagging_fraction": 0.9744427686266666,
+      "bagging_freq": 10,
+      "max_depth": 17
+    },
+    "balanced_accuracy": 0.9405682094849697,
+    "status": "completed"
+  },
+  {
+    "trial_num": 4,
+    "timestamp": "2026-04-07T12:42:43.308600",
+    "params": {
+      "num_leaves": 44,
+      "learning_rate": 0.012521954287060391,
+      "min_data_in_leaf": 22,
+      "lambda_l1": 0.4401524937396013,
+      "lambda_l2": 0.12203823484477883,
+      "feature_fraction": 0.7475884550556351,
+      "bagging_fraction": 0.5171942605576092,
+      "bagging_freq": 10,
+      "max_depth": 7
+    },
+    "balanced_accuracy": 0.9639939835126082,
+    "status": "completed"
+  },
+  {
+    "trial_num": 5,
+    "timestamp": "2026-04-07T12:44:08.783703",
+    "params": {
+      "num_leaves": 73,
+      "learning_rate": 0.020497980520950188,
+      "min_data_in_leaf": 18,
+      "lambda_l1": 0.5467102793432796,
+      "lambda_l2": 0.18485445552552704,
+      "feature_fraction": 0.9847923138822793,
+      "bagging_fraction": 0.8875664116805573,
+      "bagging_freq": 10,
+      "max_depth": 19
+    },
+    "balanced_accuracy": 0.9642867083611426,
+    "status": "completed"
+  },
+  {
+    "trial_num": 6,
+    "timestamp": "2026-04-07T12:44:14.734372",
+    "params": {
+      "num_leaves": 68,
+      "learning_rate": 0.0835361075531176,
+      "min_data_in_leaf": 7,
+      "lambda_l1": 0.1959828624191452,
+      "lambda_l2": 0.045227288910538066,
+      "feature_fraction": 0.6626651653816322,
+      "bagging_fraction": 0.6943386448447411,
+      "bagging_freq": 3,
+      "max_depth": 17
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 7,
+    "timestamp": "2026-04-07T12:44:20.706879",
+    "params": {
+      "num_leaves": 48,
+      "learning_rate": 0.01909565280104538,
+      "min_data_in_leaf": 19,
+      "lambda_l1": 0.14092422497476265,
+      "lambda_l2": 0.8021969807540397,
+      "feature_fraction": 0.5372753218398854,
+      "bagging_fraction": 0.9934434683002586,
+      "bagging_freq": 8,
+      "max_depth": 6
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 8,
+    "timestamp": "2026-04-07T12:44:26.370030",
+    "params": {
+      "num_leaves": 20,
+      "learning_rate": 0.06538248584518043,
+      "min_data_in_leaf": 23,
+      "lambda_l1": 0.7290071680409873,
+      "lambda_l2": 0.7712703466859457,
+      "feature_fraction": 0.5370223258670452,
+      "bagging_fraction": 0.6792328642721364,
+      "bagging_freq": 2,
+      "max_depth": 18
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 9,
+    "timestamp": "2026-04-07T12:45:50.122533",
+    "params": {
+      "num_leaves": 70,
+      "learning_rate": 0.02142387495644906,
+      "min_data_in_leaf": 6,
+      "lambda_l1": 0.3109823217156622,
+      "lambda_l2": 0.32518332202674705,
+      "feature_fraction": 0.864803089169032,
+      "bagging_fraction": 0.8187787356776066,
+      "bagging_freq": 9,
+      "max_depth": 11
+    },
+    "balanced_accuracy": 0.9642966617260661,
+    "status": "completed"
+  },
+  {
+    "trial_num": 10,
+    "timestamp": "2026-04-07T12:47:09.151031",
+    "params": {
+      "num_leaves": 96,
+      "learning_rate": 0.048339935673116924,
+      "min_data_in_leaf": 29,
+      "lambda_l1": 0.9322903419117872,
+      "lambda_l2": 0.5213400118627012,
+      "feature_fraction": 0.8451235367845725,
+      "bagging_fraction": 0.5075721185513784,
+      "bagging_freq": 5,
+      "max_depth": 13
+    },
+    "balanced_accuracy": 0.9643359335598811,
+    "status": "completed"
+  },
+  {
+    "trial_num": 11,
+    "timestamp": "2026-04-07T12:48:27.586120",
+    "params": {
+      "num_leaves": 100,
+      "learning_rate": 0.05032005903192507,
+      "min_data_in_leaf": 29,
+      "lambda_l1": 0.9613387714434654,
+      "lambda_l2": 0.5609067018156867,
+      "feature_fraction": 0.8513496163789992,
+      "bagging_fraction": 0.5055111967492395,
+      "bagging_freq": 6,
+      "max_depth": 13
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 12,
+    "timestamp": "2026-04-07T12:49:47.577061",
+    "params": {
+      "num_leaves": 95,
+      "learning_rate": 0.0930451293339219,
+      "min_data_in_leaf": 26,
+      "lambda_l1": 0.997183884032962,
+      "lambda_l2": 0.5029392744187087,
+      "feature_fraction": 0.8588729908849948,
+      "bagging_fraction": 0.6036118582979508,
+      "bagging_freq": 7,
+      "max_depth": 14
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 13,
+    "timestamp": "2026-04-07T12:51:05.912325",
+    "params": {
+      "num_leaves": 34,
+      "learning_rate": 0.05363423196231019,
+      "min_data_in_leaf": 12,
+      "lambda_l1": 0.7309113023034159,
+      "lambda_l2": 0.6507696084380695,
+      "feature_fraction": 0.9404570494758128,
+      "bagging_fraction": 0.5936911451951056,
+      "bagging_freq": 6,
+      "max_depth": 10
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 14,
+    "timestamp": "2026-04-07T12:51:14.067858",
+    "params": {
+      "num_leaves": 84,
+      "learning_rate": 0.06544165177998232,
+      "min_data_in_leaf": 26,
+      "lambda_l1": 0.4073082743067095,
+      "lambda_l2": 0.9954816230033232,
+      "feature_fraction": 0.7655620151757302,
+      "bagging_fraction": 0.5493028660581052,
+      "bagging_freq": 6,
+      "max_depth": 15
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 8."
+  },
+  {
+    "trial_num": 15,
+    "timestamp": "2026-04-07T12:51:22.601607",
+    "params": {
+      "num_leaves": 31,
+      "learning_rate": 0.03188811918925628,
+      "min_data_in_leaf": 26,
+      "lambda_l1": 0.010989189243771236,
+      "lambda_l2": 0.3884963818649819,
+      "feature_fraction": 0.7777081036279982,
+      "bagging_fraction": 0.6503308437472045,
+      "bagging_freq": 1,
+      "max_depth": 10
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 9."
+  },
+  {
+    "trial_num": 16,
+    "timestamp": "2026-04-07T12:51:28.114764",
+    "params": {
+      "num_leaves": 86,
+      "learning_rate": 0.07166797847558018,
+      "min_data_in_leaf": 14,
+      "lambda_l1": 0.6732717907646601,
+      "lambda_l2": 0.6293286660298155,
+      "feature_fraction": 0.6411325654584938,
+      "bagging_fraction": 0.7885630226010408,
+      "bagging_freq": 8,
+      "max_depth": 3
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 17,
+    "timestamp": "2026-04-07T12:51:43.826020",
+    "params": {
+      "num_leaves": 60,
+      "learning_rate": 0.09806950362042496,
+      "min_data_in_leaf": 23,
+      "lambda_l1": 0.8515173861900569,
+      "lambda_l2": 0.4301744539042273,
+      "feature_fraction": 0.71804991678614,
+      "bagging_fraction": 0.6246385122073201,
+      "bagging_freq": 5,
+      "max_depth": 15
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 18."
+  },
+  {
+    "trial_num": 18,
+    "timestamp": "2026-04-07T12:52:00.163256",
+    "params": {
+      "num_leaves": 39,
+      "learning_rate": 0.046536364192714647,
+      "min_data_in_leaf": 28,
+      "lambda_l1": 0.8550369118766555,
+      "lambda_l2": 0.018983581129859567,
+      "feature_fraction": 0.9134336554829187,
+      "bagging_fraction": 0.5541989489472886,
+      "bagging_freq": 7,
+      "max_depth": 9
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 19."
+  },
+  {
+    "trial_num": 19,
+    "timestamp": "2026-04-07T12:52:09.728656",
+    "params": {
+      "num_leaves": 100,
+      "learning_rate": 0.03005678093183674,
+      "min_data_in_leaf": 15,
+      "lambda_l1": 0.3355958373429766,
+      "lambda_l2": 0.5970123886998142,
+      "feature_fraction": 0.8070586643553053,
+      "bagging_fraction": 0.5067443212438874,
+      "bagging_freq": 7,
+      "max_depth": 8
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 10."
+  },
+  {
+    "trial_num": 20,
+    "timestamp": "2026-04-07T12:52:15.818399",
+    "params": {
+      "num_leaves": 53,
+      "learning_rate": 0.059176860376668215,
+      "min_data_in_leaf": 25,
+      "lambda_l1": 0.5511901533595303,
+      "lambda_l2": 0.7557546744444275,
+      "feature_fraction": 0.5953430002624878,
+      "bagging_fraction": 0.8671955332946601,
+      "bagging_freq": 4,
+      "max_depth": 20
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 21,
+    "timestamp": "2026-04-07T12:53:35.916783",
+    "params": {
+      "num_leaves": 91,
+      "learning_rate": 0.08960177025196037,
+      "min_data_in_leaf": 27,
+      "lambda_l1": 0.9902524493449532,
+      "lambda_l2": 0.4968957186703784,
+      "feature_fraction": 0.8661135364152144,
+      "bagging_fraction": 0.5750789919297137,
+      "bagging_freq": 7,
+      "max_depth": 14
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 22,
+    "timestamp": "2026-04-07T12:53:56.351061",
+    "params": {
+      "num_leaves": 81,
+      "learning_rate": 0.08623016836770246,
+      "min_data_in_leaf": 30,
+      "lambda_l1": 0.989461255532115,
+      "lambda_l2": 0.5157378469241385,
+      "feature_fraction": 0.8170217404660566,
+      "bagging_fraction": 0.6224014548116205,
+      "bagging_freq": 9,
+      "max_depth": 13
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 24."
+  },
+  {
+    "trial_num": 23,
+    "timestamp": "2026-04-07T12:54:18.671227",
+    "params": {
+      "num_leaves": 94,
+      "learning_rate": 0.07490987274317673,
+      "min_data_in_leaf": 24,
+      "lambda_l1": 0.7910890058597748,
+      "lambda_l2": 0.4103969867133103,
+      "feature_fraction": 0.90064099649104,
+      "bagging_fraction": 0.5437654779709264,
+      "bagging_freq": 9,
+      "max_depth": 16
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 27."
+  },
+  {
+    "trial_num": 24,
+    "timestamp": "2026-04-07T12:55:40.042582",
+    "params": {
+      "num_leaves": 100,
+      "learning_rate": 0.09986504317167955,
+      "min_data_in_leaf": 21,
+      "lambda_l1": 0.8876490096706745,
+      "lambda_l2": 0.29750817357747816,
+      "feature_fraction": 0.971987429477106,
+      "bagging_fraction": 0.6289396747982108,
+      "bagging_freq": 6,
+      "max_depth": 12
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 25,
+    "timestamp": "2026-04-07T12:55:56.419586",
+    "params": {
+      "num_leaves": 89,
+      "learning_rate": 0.039930045531768044,
+      "min_data_in_leaf": 28,
+      "lambda_l1": 0.6331721314907649,
+      "lambda_l2": 0.6868470489728558,
+      "feature_fraction": 0.8318223179946457,
+      "bagging_fraction": 0.5422795253336596,
+      "bagging_freq": 7,
+      "max_depth": 14
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 19."
+  },
+  {
+    "trial_num": 26,
+    "timestamp": "2026-04-07T12:56:09.632750",
+    "params": {
+      "num_leaves": 65,
+      "learning_rate": 0.07559474147822791,
+      "min_data_in_leaf": 25,
+      "lambda_l1": 0.761832234232343,
+      "lambda_l2": 0.9289869000615558,
+      "feature_fraction": 0.9118043733628534,
+      "bagging_fraction": 0.5012196275376632,
+      "bagging_freq": 8,
+      "max_depth": 11
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 15."
+  },
+  {
+    "trial_num": 27,
+    "timestamp": "2026-04-07T12:56:17.951489",
+    "params": {
+      "num_leaves": 75,
+      "learning_rate": 0.05715489609194687,
+      "min_data_in_leaf": 16,
+      "lambda_l1": 0.9299653033673537,
+      "lambda_l2": 0.5788912261942443,
+      "feature_fraction": 0.7202432327296192,
+      "bagging_fraction": 0.6700488359355914,
+      "bagging_freq": 5,
+      "max_depth": 15
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 8."
+  },
+  {
+    "trial_num": 28,
+    "timestamp": "2026-04-07T12:56:24.771191",
+    "params": {
+      "num_leaves": 80,
+      "learning_rate": 0.02818508717761982,
+      "min_data_in_leaf": 27,
+      "lambda_l1": 0.9272191689294647,
+      "lambda_l2": 0.45710913404127845,
+      "feature_fraction": 0.7905344461867343,
+      "bagging_fraction": 0.7215514614076,
+      "bagging_freq": 9,
+      "max_depth": 13
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 6."
+  },
+  {
+    "trial_num": 29,
+    "timestamp": "2026-04-07T12:56:30.638288",
+    "params": {
+      "num_leaves": 54,
+      "learning_rate": 0.04151952868732413,
+      "min_data_in_leaf": 30,
+      "lambda_l1": 0.8021045129836994,
+      "lambda_l2": 0.35402954272328924,
+      "feature_fraction": 0.589436324539841,
+      "bagging_fraction": 0.5868109493558246,
+      "bagging_freq": 4,
+      "max_depth": 17
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 30,
+    "timestamp": "2026-04-07T13:02:36.505149",
+    "params": {
+      "num_leaves": 94,
+      "learning_rate": 0.06504175937678376,
+      "min_data_in_leaf": 21,
+      "lambda_l1": 0.9981758727905862,
+      "lambda_l2": 0.24694047803621316,
+      "feature_fraction": 0.8736667587160443,
+      "bagging_fraction": 0.5983218260477575,
+      "bagging_freq": 6,
+      "max_depth": 12
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 31,
+    "timestamp": "2026-04-07T13:03:54.114910",
+    "params": {
+      "num_leaves": 32,
+      "learning_rate": 0.05326588278982903,
+      "min_data_in_leaf": 12,
+      "lambda_l1": 0.7132684619222482,
+      "lambda_l2": 0.7000589938836099,
+      "feature_fraction": 0.9418384345135948,
+      "bagging_fraction": 0.5851459510515201,
+      "bagging_freq": 6,
+      "max_depth": 10
+    },
+    "balanced_accuracy": 0.9643646708268904,
+    "status": "completed"
+  },
+  {
+    "trial_num": 32,
+    "timestamp": "2026-04-07T13:04:00.521211",
+    "params": {
+      "num_leaves": 24,
+      "learning_rate": 0.05016267920863917,
+      "min_data_in_leaf": 10,
+      "lambda_l1": 0.703654561290335,
+      "lambda_l2": 0.8568815326254268,
+      "feature_fraction": 0.9587017145847998,
+      "bagging_fraction": 0.564876275168999,
+      "bagging_freq": 7,
+      "max_depth": 10
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 6."
+  },
+  {
+    "trial_num": 33,
+    "timestamp": "2026-04-07T13:05:16.633226",
+    "params": {
+      "num_leaves": 31,
+      "learning_rate": 0.033623393661559184,
+      "min_data_in_leaf": 9,
+      "lambda_l1": 0.6082834943533999,
+      "lambda_l2": 0.7001582441358504,
+      "feature_fraction": 0.9448110964211424,
+      "bagging_fraction": 0.5346901414571664,
+      "bagging_freq": 5,
+      "max_depth": 14
+    },
+    "balanced_accuracy": 0.9641298664913333,
+    "status": "completed"
+  },
+  {
+    "trial_num": 34,
+    "timestamp": "2026-04-07T13:06:37.398530",
+    "params": {
+      "num_leaves": 43,
+      "learning_rate": 0.08111593344897228,
+      "min_data_in_leaf": 12,
+      "lambda_l1": 0.4466615085431446,
+      "lambda_l2": 0.5663800571802831,
+      "feature_fraction": 0.9959782326816243,
+      "bagging_fraction": 0.6070175425949984,
+      "bagging_freq": 8,
+      "max_depth": 8
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 35,
+    "timestamp": "2026-04-07T13:06:59.265794",
+    "params": {
+      "num_leaves": 52,
+      "learning_rate": 0.024637945499805136,
+      "min_data_in_leaf": 18,
+      "lambda_l1": 0.5510985218364234,
+      "lambda_l2": 0.6958868054377629,
+      "feature_fraction": 0.8865537985489856,
+      "bagging_fraction": 0.6509248793173512,
+      "bagging_freq": 6,
+      "max_depth": 12
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 26."
+  },
+  {
+    "trial_num": 36,
+    "timestamp": "2026-04-07T13:07:13.197463",
+    "params": {
+      "num_leaves": 59,
+      "learning_rate": 0.013018399353729013,
+      "min_data_in_leaf": 20,
+      "lambda_l1": 0.8943505203786088,
+      "lambda_l2": 0.10536404607912862,
+      "feature_fraction": 0.9298538418154562,
+      "bagging_fraction": 0.758164855796332,
+      "bagging_freq": 3,
+      "max_depth": 16
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 15."
+  },
+  {
+    "trial_num": 37,
+    "timestamp": "2026-04-07T13:07:18.870400",
+    "params": {
+      "num_leaves": 37,
+      "learning_rate": 0.043973510309811246,
+      "min_data_in_leaf": 28,
+      "lambda_l1": 0.824365169556078,
+      "lambda_l2": 0.23504123380827596,
+      "feature_fraction": 0.7383160391214807,
+      "bagging_fraction": 0.5306937688354698,
+      "bagging_freq": 10,
+      "max_depth": 4
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 38,
+    "timestamp": "2026-04-07T13:07:24.921274",
+    "params": {
+      "num_leaves": 26,
+      "learning_rate": 0.03499007660417612,
+      "min_data_in_leaf": 23,
+      "lambda_l1": 0.5065330684956244,
+      "lambda_l2": 0.4743110608540881,
+      "feature_fraction": 0.6934469490930127,
+      "bagging_fraction": 0.571588220056386,
+      "bagging_freq": 7,
+      "max_depth": 6
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 39,
+    "timestamp": "2026-04-07T13:08:46.143205",
+    "params": {
+      "num_leaves": 46,
+      "learning_rate": 0.06074887943544354,
+      "min_data_in_leaf": 13,
+      "lambda_l1": 0.6458632558033093,
+      "lambda_l2": 0.5539205999227014,
+      "feature_fraction": 0.8410532663761489,
+      "bagging_fraction": 0.6928307914034277,
+      "bagging_freq": 8,
+      "max_depth": 11
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 40,
+    "timestamp": "2026-04-07T13:08:51.758950",
+    "params": {
+      "num_leaves": 49,
+      "learning_rate": 0.07136783894929753,
+      "min_data_in_leaf": 17,
+      "lambda_l1": 0.6909653513111719,
+      "lambda_l2": 0.8365184486001941,
+      "feature_fraction": 0.5133251848628692,
+      "bagging_fraction": 0.5243449090019742,
+      "bagging_freq": 3,
+      "max_depth": 9
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 41,
+    "timestamp": "2026-04-07T13:08:57.519325",
+    "params": {
+      "num_leaves": 24,
+      "learning_rate": 0.05145683374632886,
+      "min_data_in_leaf": 11,
+      "lambda_l1": 0.7334579746969034,
+      "lambda_l2": 0.642431340634658,
+      "feature_fraction": 0.9399027396560182,
+      "bagging_fraction": 0.593898653421758,
+      "bagging_freq": 6,
+      "max_depth": 10
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 42,
+    "timestamp": "2026-04-07T13:10:16.297694",
+    "params": {
+      "num_leaves": 35,
+      "learning_rate": 0.05481770616151228,
+      "min_data_in_leaf": 5,
+      "lambda_l1": 0.5839059140030198,
+      "lambda_l2": 0.6545653345615462,
+      "feature_fraction": 0.9707417351625535,
+      "bagging_fraction": 0.5747405943550241,
+      "bagging_freq": 4,
+      "max_depth": 13
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 43,
+    "timestamp": "2026-04-07T13:11:13.761570",
+    "params": {
+      "num_leaves": 42,
+      "learning_rate": 0.03867495222143094,
+      "min_data_in_leaf": 9,
+      "lambda_l1": 0.7750287295256005,
+      "lambda_l2": 0.7386239719822631,
+      "feature_fraction": 0.8921362451565202,
+      "bagging_fraction": 0.6465654677605255,
+      "bagging_freq": 6,
+      "max_depth": 11
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 73."
+  },
+  {
+    "trial_num": 44,
+    "timestamp": "2026-04-07T13:11:19.867246",
+    "params": {
+      "num_leaves": 29,
+      "learning_rate": 0.0910199494767716,
+      "min_data_in_leaf": 8,
+      "lambda_l1": 0.9516648627189921,
+      "lambda_l2": 0.6009584776488673,
+      "feature_fraction": 0.9234953169575493,
+      "bagging_fraction": 0.9301194397249982,
+      "bagging_freq": 5,
+      "max_depth": 9
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 45,
+    "timestamp": "2026-04-07T13:11:25.854672",
+    "params": {
+      "num_leaves": 34,
+      "learning_rate": 0.06705222671350632,
+      "min_data_in_leaf": 12,
+      "lambda_l1": 0.4982662689067361,
+      "lambda_l2": 0.1597338116653298,
+      "feature_fraction": 0.5692259198403481,
+      "bagging_fraction": 0.7202858728190467,
+      "bagging_freq": 8,
+      "max_depth": 7
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 46,
+    "timestamp": "2026-04-07T13:12:46.661513",
+    "params": {
+      "num_leaves": 64,
+      "learning_rate": 0.0778277073604009,
+      "min_data_in_leaf": 14,
+      "lambda_l1": 0.7405035107181178,
+      "lambda_l2": 0.5379079576010967,
+      "feature_fraction": 0.8665099265525821,
+      "bagging_fraction": 0.612728853341915,
+      "bagging_freq": 6,
+      "max_depth": 10
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 47,
+    "timestamp": "2026-04-07T13:12:52.449479",
+    "params": {
+      "num_leaves": 39,
+      "learning_rate": 0.01626443928704857,
+      "min_data_in_leaf": 29,
+      "lambda_l1": 0.8839170033038598,
+      "lambda_l2": 0.8230213633361355,
+      "feature_fraction": 0.6298219220049436,
+      "bagging_fraction": 0.5184849178432865,
+      "bagging_freq": 7,
+      "max_depth": 12
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 48,
+    "timestamp": "2026-04-07T13:12:58.244395",
+    "params": {
+      "num_leaves": 21,
+      "learning_rate": 0.055315085719018976,
+      "min_data_in_leaf": 16,
+      "lambda_l1": 0.6663876752753,
+      "lambda_l2": 0.36379253945279855,
+      "feature_fraction": 0.950818989992344,
+      "bagging_fraction": 0.5522539319861862,
+      "bagging_freq": 5,
+      "max_depth": 14
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 49,
+    "timestamp": "2026-04-07T13:13:04.810446",
+    "params": {
+      "num_leaves": 72,
+      "learning_rate": 0.03630649362495858,
+      "min_data_in_leaf": 26,
+      "lambda_l1": 0.8408532549401349,
+      "lambda_l2": 0.7864907829800856,
+      "feature_fraction": 0.7635339003916767,
+      "bagging_fraction": 0.5014924957448115,
+      "bagging_freq": 10,
+      "max_depth": 16
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 6."
+  },
+  {
+    "trial_num": 50,
+    "timestamp": "2026-04-07T13:13:11.552875",
+    "params": {
+      "num_leaves": 50,
+      "learning_rate": 0.0454835664728421,
+      "min_data_in_leaf": 24,
+      "lambda_l1": 0.38208586242557496,
+      "lambda_l2": 0.8866716587224688,
+      "feature_fraction": 0.8015528792661888,
+      "bagging_fraction": 0.583035115056884,
+      "bagging_freq": 4,
+      "max_depth": 13
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 6."
+  },
+  {
+    "trial_num": 51,
+    "timestamp": "2026-04-07T13:13:24.172568",
+    "params": {
+      "num_leaves": 90,
+      "learning_rate": 0.08746567897217367,
+      "min_data_in_leaf": 27,
+      "lambda_l1": 0.9678401771702996,
+      "lambda_l2": 0.4802991386088163,
+      "feature_fraction": 0.8530101675046573,
+      "bagging_fraction": 0.564053274293042,
+      "bagging_freq": 7,
+      "max_depth": 14
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 14."
+  },
+  {
+    "trial_num": 52,
+    "timestamp": "2026-04-07T13:13:41.627491",
+    "params": {
+      "num_leaves": 95,
+      "learning_rate": 0.09219164635219408,
+      "min_data_in_leaf": 29,
+      "lambda_l1": 0.9989430072939482,
+      "lambda_l2": 0.6089929876352173,
+      "feature_fraction": 0.8849932346007643,
+      "bagging_fraction": 0.6342325219792125,
+      "bagging_freq": 6,
+      "max_depth": 15
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 20."
+  },
+  {
+    "trial_num": 53,
+    "timestamp": "2026-04-07T13:13:54.326419",
+    "params": {
+      "num_leaves": 91,
+      "learning_rate": 0.08383322991413264,
+      "min_data_in_leaf": 27,
+      "lambda_l1": 0.9064259135356565,
+      "lambda_l2": 0.7240045221129027,
+      "feature_fraction": 0.8207553892711629,
+      "bagging_fraction": 0.5260325679296032,
+      "bagging_freq": 7,
+      "max_depth": 14
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 14."
+  },
+  {
+    "trial_num": 54,
+    "timestamp": "2026-04-07T13:15:16.549426",
+    "params": {
+      "num_leaves": 86,
+      "learning_rate": 0.06817607741442092,
+      "min_data_in_leaf": 25,
+      "lambda_l1": 0.8610265582981798,
+      "lambda_l2": 0.06830077780970145,
+      "feature_fraction": 0.9993181351731658,
+      "bagging_fraction": 0.6703820742961721,
+      "bagging_freq": 8,
+      "max_depth": 11
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 55,
+    "timestamp": "2026-04-07T13:15:28.449861",
+    "params": {
+      "num_leaves": 99,
+      "learning_rate": 0.09983255379966934,
+      "min_data_in_leaf": 26,
+      "lambda_l1": 0.9447957349159366,
+      "lambda_l2": 0.506707309774139,
+      "feature_fraction": 0.8512894200759805,
+      "bagging_fraction": 0.5543989167958778,
+      "bagging_freq": 7,
+      "max_depth": 18
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 13."
+  },
+  {
+    "trial_num": 56,
+    "timestamp": "2026-04-07T13:16:53.978365",
+    "params": {
+      "num_leaves": 97,
+      "learning_rate": 0.07988340637594048,
+      "min_data_in_leaf": 22,
+      "lambda_l1": 0.8155613707264421,
+      "lambda_l2": 0.43309164356100976,
+      "feature_fraction": 0.9103800058114884,
+      "bagging_fraction": 0.8324365266728688,
+      "bagging_freq": 9,
+      "max_depth": 13
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 57,
+    "timestamp": "2026-04-07T13:18:25.866143",
+    "params": {
+      "num_leaves": 92,
+      "learning_rate": 0.09326561000364289,
+      "min_data_in_leaf": 24,
+      "lambda_l1": 0.05583338549013672,
+      "lambda_l2": 0.3017357547901931,
+      "feature_fraction": 0.8691424111111649,
+      "bagging_fraction": 0.6008066855468441,
+      "bagging_freq": 5,
+      "max_depth": 12
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 58,
+    "timestamp": "2026-04-07T13:19:59.082608",
+    "params": {
+      "num_leaves": 87,
+      "learning_rate": 0.06093206481332744,
+      "min_data_in_leaf": 28,
+      "lambda_l1": 0.5991262620400114,
+      "lambda_l2": 0.6702628640366299,
+      "feature_fraction": 0.9687256642275943,
+      "bagging_fraction": 0.5794239692202441,
+      "bagging_freq": 6,
+      "max_depth": 15
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 59,
+    "timestamp": "2026-04-07T13:20:05.849551",
+    "params": {
+      "num_leaves": 56,
+      "learning_rate": 0.05341155105496903,
+      "min_data_in_leaf": 30,
+      "lambda_l1": 0.21981168894512843,
+      "lambda_l2": 0.6262576195779814,
+      "feature_fraction": 0.6658663343690601,
+      "bagging_fraction": 0.5405006159715822,
+      "bagging_freq": 7,
+      "max_depth": 8
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 5."
+  },
+  {
+    "trial_num": 60,
+    "timestamp": "2026-04-07T13:20:15.085374",
+    "params": {
+      "num_leaves": 80,
+      "learning_rate": 0.07339327954542385,
+      "min_data_in_leaf": 29,
+      "lambda_l1": 0.7063952283404401,
+      "lambda_l2": 0.0016954436921187144,
+      "feature_fraction": 0.7836780355750173,
+      "bagging_fraction": 0.620624752029063,
+      "bagging_freq": 9,
+      "max_depth": 16
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 9."
+  },
+  {
+    "trial_num": 61,
+    "timestamp": "2026-04-07T13:21:38.175882",
+    "params": {
+      "num_leaves": 100,
+      "learning_rate": 0.09879185430708488,
+      "min_data_in_leaf": 21,
+      "lambda_l1": 0.9701623424290515,
+      "lambda_l2": 0.38907398493545886,
+      "feature_fraction": 0.9331945986652286,
+      "bagging_fraction": 0.6349914642171802,
+      "bagging_freq": 6,
+      "max_depth": 12
+    },
+    "balanced_accuracy": 0.9643424788655172,
+    "status": "completed"
+  },
+  {
+    "trial_num": 62,
+    "timestamp": "2026-04-07T13:21:53.058036",
+    "params": {
+      "num_leaves": 97,
+      "learning_rate": 0.0850797839829749,
+      "min_data_in_leaf": 25,
+      "lambda_l1": 0.8833451918934545,
+      "lambda_l2": 0.1639560136996289,
+      "feature_fraction": 0.9048201729832929,
+      "bagging_fraction": 0.5894498075273795,
+      "bagging_freq": 6,
+      "max_depth": 13
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 15."
+  },
+  {
+    "trial_num": 63,
+    "timestamp": "2026-04-07T13:22:17.904905",
+    "params": {
+      "num_leaves": 93,
+      "learning_rate": 0.06303503320568864,
+      "min_data_in_leaf": 23,
+      "lambda_l1": 0.922247398559257,
+      "lambda_l2": 0.2484609883790029,
+      "feature_fraction": 0.9736750893547955,
+      "bagging_fraction": 0.5598685728578324,
+      "bagging_freq": 5,
+      "max_depth": 10
+    },
+    "status": "failed",
+    "error": "Trial was pruned at iteration 28."
+  }
+]

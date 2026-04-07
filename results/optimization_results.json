@@ -1,0 +1,27 @@
+{
+  "optimization_complete": true,
+  "best_trial": 27,
+  "best_validation_balanced_accuracy": 0.9554725348802791,
+  "best_hyperparameters": {
+    "num_leaves": 52,
+    "learning_rate": 0.04824674369514353,
+    "min_data_in_leaf": 28,
+    "lambda_l1": 0.22558653654370853,
+    "lambda_l2": 0.581750821966973,
+    "feature_fraction": 0.9009701267702857,
+    "bagging_fraction": 0.9408242604062721,
+    "bagging_freq": 4,
+    "max_depth": 5
+  },
+  "training_set_size": 6300,
+  "validation_set_size": 623700,
+  "class_weights": {
+    "Low": 0.5677210056772101,
+    "Medium": 0.8782936010037641,
+    "High": 10.0
+  },
+  "final_model_val_balanced_accuracy": 0.9695715031472295,
+  "final_model_val_accuracy": 0.9841269841269841,
+  "total_trials": 30,
+  "timestamp": "2026-04-06T20:46:03.881271"
+}
