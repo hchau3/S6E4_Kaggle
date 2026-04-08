@@ -1,0 +1,18 @@
+services:
+  lightgbm:
+    build: .
+    container_name: s6e4_lightgbm
+    volumes:
+      # Mount data directory for input
+      - ./data:/app/data
+      # Mount results directory for output
+      - ./results:/app/results
+      # Mount submissions directory for output
+      - ./submissions:/app/submissions
+    environment:
+      - PYTHONUNBUFFERED=1
+    # Override the default command if needed - examples below
+    # Uncomment one of these to use instead of default train_lightgbm.py:
+    # command: python formula.py
+    # command: python evaluate_formula.py
+    # command: jupyter notebook --ip=0.0.0.0 --allow-root

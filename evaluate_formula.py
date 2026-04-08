@@ -1,3 +1,5 @@
+# Based on findings of https://www.kaggle.com/code/cdeotte/original-data-exact-formula
+
 import pandas as pd
 import numpy as np
 from sklearn.metrics import balanced_accuracy_score, classification_report, confusion_matrix
